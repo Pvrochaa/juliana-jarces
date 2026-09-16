@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Juliana Jarces Odontologia | Agende pelo WhatsApp</title>
+<meta name="description" content="Dra. Juliana Jarces - Odontologia com atendimento humanizado. Agende sua avaliação em poucos cliques pelo WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===== BOTÃO MOBILE (abre o menu lateral) ===== -->
+<button id="menuToggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<div id="overlay" class="overlay"></div>
+
+<!-- ===== MENU LATERAL ESQUERDO ===== -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-top">
+    <a href="#inicio" class="brand">
+      <img src="assets/icon.svg" alt="" class="brand-icon">
+      <span class="brand-text">
+        <strong>Juliana Jarces</strong>
+        <small>ODONTOLOGIA</small>
+      </span>
+    </a>
+  </div>
+
+  <nav class="sidebar-nav" aria-label="Navegação principal">
+    <a href="#inicio" class="nav-link active"><span class="nav-dot"></span>Início</a>
+    <a href="#sobre" class="nav-link"><span class="nav-dot"></span>Sobre a Dra. Juliana</a>
+    <a href="#servicos" class="nav-link"><span class="nav-dot"></span>Serviços</a>
+    <a href="#diferenciais" class="nav-link"><span class="nav-dot"></span>Diferenciais</a>
+    <a href="#depoimentos" class="nav-link"><span class="nav-dot"></span>Depoimentos</a>
+    <a href="#duvidas" class="nav-link"><span class="nav-dot"></span>Dúvidas Frequentes</a>
+  </nav>
+
+  <div class="sidebar-bottom">
+    <p>Prefere falar agora?</p>
+    <a href="#" class="btn btn-whatsapp btn-block js-whatsapp" data-msg="Olá! Vim pelo site e gostaria de agendar uma consulta.">
+      <svg viewBox="0 0 24 24" class="ico-wpp" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C10.1 9 9.6 7.8 9.4 7.3c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.6 1.4 5.1L2 22l5-1.3c1.4.8 3.1 1.2 4.9 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3C4 15 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+      Agendar pelo WhatsApp
+    </a>
+  </div>
+</aside>
+
+<!-- ===== CONTEÚDO ===== -->
+<div class="page">
+
+  <!-- HERO -->
+  <header class="hero" id="inicio">
+    <div class="hero-inner">
+      <p class="eyebrow">Odontologia com atendimento humanizado</p>
+      <h1>Um sorriso saudável começa com uma conversa <span>simples</span>.</h1>
+      <p class="hero-sub">Fale agora com a Dra. Juliana Jarces e agende sua avaliação em menos de 1 minuto — direto pelo WhatsApp, sem burocracia.</p>
+      <div class="hero-cta">
+        <a href="#" class="btn btn-whatsapp btn-lg js-whatsapp" data-msg="Olá! Gostaria de agendar uma avaliação odontológica.">
+          <svg viewBox="0 0 24 24" class="ico-wpp" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C10.1 9 9.6 7.8 9.4 7.3c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.6 1.4 5.1L2 22l5-1.3c1.4.8 3.1 1.2 4.9 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3C4 15 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+          Quero agendar minha consulta
+        </a>
+        <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+      </div>
+
+      <div class="hero-stats">
+        <div><strong>UFSC</strong><span>cirurgiã-dentista formada</span></div>
+        <div><strong>14</strong><span>certificações concluídas</span></div>
+        <div><strong>100%</strong><span>foco em atendimento humanizado</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-card">
+        <img src="assets/icon.svg" alt="" class="hero-card-icon">
+        <p>“Resposta no WhatsApp em minutos e consulta marcada no mesmo dia.”</p>
+        <span>— experiência real de pacientes</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <div class="section-grid">
+      <div class="about-photo">
+        <div class="photo-frame">
+          <img src="assets/jarces.png" alt="Dra. Juliana Jarces, cirurgiã-dentista formada pela UFSC" class="photo-real">
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="tag">Sobre</p>
+        <h2>Dra. Juliana Jarces</h2>
+        <p class="lead">Cirurgiã-dentista dedicada a oferecer um atendimento próximo, sem pressa e sem julgamentos — porque cuidar do seu sorriso também é cuidar de como você se sente na cadeira.</p>
+        <p>Formada em Odontologia pela Universidade Federal de Santa Catarina (UFSC), a Dra. Juliana já soma 14 certificações na área — com destaque para Ortodontia Infantil e Diagnóstico e Plano de Tratamento em Odontopediatria. Sua trajetória inclui também o Ensino Médio Técnico em Informática pelo IFSUL e voluntariado em programas de educação e prevenção em saúde bucal, unindo técnica, organização e, acima de tudo, escuta.</p>
+        <ul class="about-list">
+          <li>Cirurgiã-dentista formada pela UFSC</li>
+          <li>14 certificações, com foco em Odontopediatria e Ortodontia Infantil</li>
+          <li>Voluntariado ativo em educação e prevenção de saúde bucal</li>
+          <li>Atendimento acolhedor, especialmente pensado para o público infantil</li>
+        </ul>
+        <a href="#" class="btn btn-whatsapp js-whatsapp" data-msg="Olá! Gostaria de saber mais sobre os tratamentos com a Dra. Juliana.">Falar com a equipe</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="section section-alt" id="servicos">
+    <p class="tag center">Serviços</p>
+    <h2 class="center">Tratamentos pensados para cada fase do seu sorriso</h2>
+    <p class="section-sub center">Escolha o serviço e fale direto com a nossa equipe pelo WhatsApp para agendar sua avaliação.</p>
+
+    <div class="cards-grid">
+      <article class="card">
+        <div class="card-icon">🦷</div>
+        <h3>Avaliação &amp; Clínica Geral</h3>
+        <p>Diagnóstico completo, limpeza e prevenção para manter sua saúde bucal em dia.</p>
+        <a href="#" class="card-link js-whatsapp" data-msg="Olá! Quero agendar uma avaliação de Clínica Geral.">Agendar pelo WhatsApp →</a>
+      </article>
+      <article class="card">
+        <div class="card-icon">✨</div>
+        <h3>Odontologia Estética</h3>
+        <p>Lentes de contato dental, facetas e harmonização do sorriso com resultado natural.</p>
+        <a href="#" class="card-link js-whatsapp" data-msg="Olá! Tenho interesse em Odontologia Estética.">Agendar pelo WhatsApp →</a>
+      </article>
+      <article class="card">
+        <div class="card-icon">🌟</div>
+        <h3>Clareamento Dental</h3>
+        <p>Técnicas seguras e eficazes para um sorriso mais claro em poucas sessões.</p>
+        <a href="#" class="card-link js-whatsapp" data-msg="Olá! Quero saber mais sobre Clareamento Dental.">Agendar pelo WhatsApp →</a>
+      </article>
+      <article class="card">
+        <div class="card-icon">🪥</div>
+        <h3>Ortodontia</h3>
+        <p>Aparelhos fixos e alinhadores para corrigir o posicionamento dos dentes com conforto.</p>
+        <a href="#" class="card-link js-whatsapp" data-msg="Olá! Tenho interesse em Ortodontia (aparelho).">Agendar pelo WhatsApp →</a>
+      </article>
+      <article class="card">
+        <div class="card-icon">🔩</div>
+        <h3>Implantes Dentários</h3>
+        <p>Recupere a função e a estética com implantes planejados com tecnologia de ponta.</p>
+        <a href="#" class="card-link js-whatsapp" data-msg="Olá! Quero saber mais sobre Implantes Dentários.">Agendar pelo WhatsApp →</a>
+      </article>
+      <article class="card">
+        <div class="card-icon">🧒</div>
+        <h3>Odontopediatria</h3>
+        <p>Atendimento lúdico e acolhedor para os pequenos criarem uma boa relação com o dentista.</p>
+        <a href="#" class="card-link js-whatsapp" data-msg="Olá! Gostaria de agendar uma consulta de Odontopediatria.">Agendar pelo WhatsApp →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="section" id="diferenciais">
+    <p class="tag center">Diferenciais</p>
+    <h2 class="center">Por que pacientes escolhem a Dra. Juliana</h2>
+
+    <div class="features-grid">
+      <div class="feature">
+        <div class="feature-icon">💬</div>
+        <h3>Atendimento Humanizado</h3>
+        <p>Cada consulta começa com uma escuta atenta, sem pressa e sem julgamentos.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🔬</div>
+        <h3>Tecnologia de Ponta</h3>
+        <p>Equipamentos modernos para diagnósticos precisos e tratamentos mais confortáveis.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🛋️</div>
+        <h3>Ambiente Acolhedor</h3>
+        <p>Espaço climatizado e pensado para reduzir a ansiedade antes e durante o atendimento.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📍</div>
+        <h3>Fácil Acesso</h3>
+        <p>Localização de fácil acesso, com opções de estacionamento nas proximidades.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="section section-alt" id="depoimentos">
+    <p class="tag center">Depoimentos</p>
+    <h2 class="center">Quem já passou pela cadeira, aprova</h2>
+
+    <div class="testimonials-grid">
+      <blockquote class="testimonial">
+        <p>“Marquei minha consulta pelo WhatsApp e no mesmo dia já tive um horário. Atendimento excelente do início ao fim.”</p>
+        <cite>Mariana S.</cite>
+      </blockquote>
+      <blockquote class="testimonial">
+        <p>“Sempre tive medo de dentista, mas a Dra. Juliana e a equipe me deixaram super à vontade. Recomendo demais.”</p>
+        <cite>Carlos R.</cite>
+      </blockquote>
+      <blockquote class="testimonial">
+        <p>“Fiz o clareamento e o resultado ficou natural, exatamente como conversamos antes do procedimento.”</p>
+        <cite>Patrícia L.</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="duvidas">
+    <p class="tag center">Dúvidas Frequentes</p>
+    <h2 class="center">Perguntas que recebemos com frequência</h2>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question">
+          Como funciona o agendamento pelo WhatsApp?
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>É simples: clique em qualquer botão "Agendar pelo WhatsApp" do site, envie a mensagem (já vem pronta) e nossa equipe responde com os horários disponíveis para você escolher.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          A clínica atende convênios odontológicos?
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Trabalhamos com atendimento particular e alguns convênios. Chame no WhatsApp e confirmamos se o seu plano é aceito.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          É possível parcelar o tratamento?
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Sim! Oferecemos condições facilitadas de pagamento. Fale com a nossa equipe para montarmos a melhor forma para o seu caso.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Vocês atendem emergências?
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Sim, procuramos encaixar urgências o quanto antes. Envie uma mensagem no WhatsApp descrevendo o seu caso.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          O que devo levar na primeira consulta?
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Basta levar um documento com foto e, se tiver, exames odontológicos recentes. O restante nossa equipe orienta no atendimento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final">
+    <h2>Seu sorriso não pode esperar.</h2>
+    <p>Fale agora com a equipe da Dra. Juliana Jarces e agende sua avaliação pelo WhatsApp.</p>
+    <a href="#" class="btn btn-whatsapp btn-lg js-whatsapp" data-msg="Olá! Vim pelo site e quero agendar minha consulta.">
+      <svg viewBox="0 0 24 24" class="ico-wpp" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C10.1 9 9.6 7.8 9.4 7.3c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.6 1.4 5.1L2 22l5-1.3c1.4.8 3.1 1.2 4.9 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3C4 15 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+      Falar com a equipe agora
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/icon.svg" alt="" class="brand-icon">
+        <div>
+          <strong>Juliana Jarces Odontologia</strong>
+          <p>Atendimento humanizado, do primeiro contato ao último ajuste do seu sorriso.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#duvidas">Dúvidas Frequentes</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contato</h4>
+        <a href="#" class="js-whatsapp" data-msg="Olá! Vim pelo site da clínica.">+55 51 99789-1969</a>
+        <a href="#">@julianajarces.odonto</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Juliana Jarces Odontologia. Todos os direitos reservados.</p>
+      <p>Site desenvolvido pela Rochaa Corporation © 2026</p>
+    </div>
+  </footer>
+
+</div>
+
+<!-- BOTÃO FLUTUANTE WHATSAPP -->
+<a href="#" class="whatsapp-float js-whatsapp" data-msg="Olá! Gostaria de agendar uma consulta." aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C10.1 9 9.6 7.8 9.4 7.3c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.6 1.4 5.1L2 22l5-1.3c1.4.8 3.1 1.2 4.9 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3C4 15 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
